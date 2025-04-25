@@ -11,6 +11,9 @@
 3. [Graphic Design with #ggplot2](https://rstudio-conf-2022.github.io/ggplot2-graphic-design/)
 4. [RAWGraphs](https://www.rawgraphs.io/)
 
+## Data-driven Narratives
+1. [Data Don’ts: Expert Tips to Avoid Misleading Audiences With Numbers](https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/)
+
 ## Data Publication
 1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
 2. [Sharing Data - What To Do With Your Processed Data](https://the-engine-room.github.io/responsible-data-handbook/assets/pdf/sharing-data-02c.pdf)
