@@ -10,6 +10,7 @@
 2. Inclusivity in Data Visualisations - [Blog](https://urban-institute.medium.com/how-can-data-communicators-lead-inclusivity-efforts-for-visualizations-97cb0fe53cbe?source=rss-ed38af6a2b4c------2)
 3. [Graphic Design with #ggplot2](https://rstudio-conf-2022.github.io/ggplot2-graphic-design/)
 4. [RAWGraphs](https://www.rawgraphs.io/)
+5. [A 100% stacked bar chart is just a cubist pie chart](https://www.linkedin.com/pulse/100-stacked-bar-chart-just-cubist-pie-steve-wexler-qjjbe/)
 
 ## Data-driven Narratives
 1. [Data Don’ts: Expert Tips to Avoid Misleading Audiences With Numbers](https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/)
