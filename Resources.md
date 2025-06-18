@@ -19,9 +19,10 @@
 1. [How to publish open data: a list of advice and tools](https://github.com/theodi/data-publish-list)
 2. [Sharing Data - What To Do With Your Processed Data](https://the-engine-room.github.io/responsible-data-handbook/assets/pdf/sharing-data-02c.pdf)
 
-## Research
+## Other Guides
 1. [How to conduct surveys](https://scholar.harvard.edu/files/stantcheva/files/How_to_run_surveys_Stantcheva.pdf)
 2. [Anonymisation And Personal Data](https://www.fsd.tuni.fi/en/services/data-management-guidelines/anonymisation-and-identifiers/)
+3. [Using Data to Expose Systemic Gender-Based Violence — in 10 Steps](https://gijn.org/stories/10-steps-data-expose-gender-violence-eswatini/)
 
 ## Tools
 1. [Tidy Data Tutor](https://tidydatatutor.com/)
