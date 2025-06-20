@@ -31,6 +31,7 @@
 ## Books
 1. Data Action: Using Data for Public Good
 2. [Data Playbook](https://solferinoacademy.com/data-playbook/)
+3. [Decoding FBI Crime Data](https://ucrbook.com/)
 
 ## Courses
 1. [R and the Tidyverse for working with data](https://carpentries-incubator.github.io/r-tidyverse-4-datasets)
